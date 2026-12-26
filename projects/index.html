@@ -1,25 +1,138 @@
 <!doctype html>
-<html lang="sq"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projektet · Arjanit Gojani</title>
-<style>
-*{box-sizing:border-box}body{margin:auto;width:min(94%,1030px);padding:36px 10px 54px;background:#f5f5ee;color:#112f33;font:16px/1.55 system-ui,sans-serif}
-header,nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #c8d4cd;padding-bottom:18px}
-a{color:#00584d;text-underline-offset:4px;font-size:15px;font-weight:600}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.07;letter-spacing:-.055em;margin:48px 0 15px}
-p{color:#405c5e;margin:0 0 26px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));gap:16px}
-article{padding:clamp(18px,3vw,30px);background:white;border:1px solid #d7dfda;border-radius:16px;display:flex;flex-direction:column}
-small{color:#076355;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
-h2{line-height:1.15;letter-spacing:-.035em;margin:16px 0 10px;font-size:26px}nav{margin-top:auto}
-.try{background:#06574f;color:white;padding:9px 14px;border-radius:7px;text-decoration:none}
-a:hover{color:#a04618}.try:hover{background:#0c766a;color:white}
-</style>
-<header><b>Arjanit Gojani</b><a href="https://github.com/arjanyy">GitHub ↗</a></header>
-<h1>Projektet e mia</h1><p>Gjashtë projekte që mund t’i provosh në shfletues dhe dy projekte Java për kompjuter. Udhëzimet e nisjes i gjen te README i secilit projekt.</p>
-<main><article><small>UX/UI · Prototip</small><h2>TEB Mobile</h2><p>Eksploro skicat, rrugëtimin e përdoruesit dhe simulimin e një pagese fiktive për një biznes të vogël.</p><nav><a class="try" href="/TEB-Mobile-UX/">Provoje ↗</a><a href="https://github.com/arjanyy/TEB-Mobile-UX">Kodi ↗</a><a href="https://github.com/arjanyy/TEB-Mobile-UX/archive/refs/heads/main.zip">Shkarko ZIP</a></nav></article>
-<article><small>HTML · CSS · SVG</small><h2>Pasaporta digjitale</h2><p>Njihu me Arta Orbitën, udhërrëfyesen e një kampusi imagjinar.</p><nav><a class="try" href="/Digital-Passport/">Provoje ↗</a><a href="https://github.com/arjanyy/Digital-Passport">Kodi ↗</a><a href="https://github.com/arjanyy/Digital-Passport/archive/refs/heads/main.zip">Shkarko ZIP</a></nav></article>
-<article><small>React · Vite</small><h2>Planifikuesi i studimeve</h2><p>Ndërto planin e semestrit me deri në 18 ECTS dhe ruaj zgjedhjet në shfletues.</p><nav><a class="try" href="https://arjanyy.github.io/Study-Planner/">Provoje ↗</a><a href="https://github.com/arjanyy/Study-Planner">Kodi ↗</a><a href="https://github.com/arjanyy/Study-Planner/archive/refs/heads/main.zip">Shkarko ZIP</a></nav></article>
-<article><small>JavaScript · JSON</small><h2>Katalogu i punëtorive</h2><p>Krahaso orët sipas kategorive dhe ruaj punëtoritë që të interesojnë.</p><nav><a class="try" href="https://arjanyy.github.io/Workshop-Catalog/">Provoje ↗</a><a href="https://github.com/arjanyy/Workshop-Catalog">Kodi ↗</a><a href="https://github.com/arjanyy/Workshop-Catalog/archive/refs/heads/main.zip">Shkarko ZIP</a></nav></article>
-<article><small>JavaFX · TCP</small><h2>Biseda në grup</h2><p>Lidh dy klientë lokalë, krijo një dhomë dhe shkëmbe mesazhe në kohë reale.</p><nav><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Distributed-Chat">Kodi ↗</a><a href="Distributed-Chat.zip">Shkarko ZIP</a></nav></article>
-<article><small>Java · AES-GCM</small><h2>Serveri AES</h2><p>Provo kërkesat paralele nga tre klientë lokalë dhe shiko çfarë ndodh kur lidhet i katërti.</p><nav><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/AES-Server">Kodi ↗</a><a href="AES-Server.zip">Shkarko ZIP</a></nav></article>
-<article><small>React · Vite</small><h2>Kalkulatori i zbritjeve</h2><p>Ndrysho sasinë e secilit lloj produkti dhe kontrollo kur zbatohet zbritja prej 10%.</p><nav><a class="try" href="https://arjanyy.github.io/projects/Discount-Calculator/docs/">Provoje ↗</a><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Discount-Calculator">Kodi ↗</a><a href="Discount-Calculator.zip">Shkarko ZIP</a></nav></article>
-<article><small>React · Vite</small><h2>Punëtori për dy</h2><p>Kërko aktivitete me vende të lira dhe simulo një rezervim për dy persona.</p><nav><a class="try" href="https://arjanyy.github.io/projects/Workshop-Booking/docs/">Provoje ↗</a><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Workshop-Booking">Kodi ↗</a><a href="Workshop-Booking.zip">Shkarko ZIP</a></nav></article></main></html>
+<html lang="sq"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projektet dhe aftësitë · Arjanit Gojani</title>
+<link rel="stylesheet" href="catalog.css"></head><body>
+<header><a href="/">← Arjanit Gojani</a><a href="/#skills">Aftësitë</a></header>
+<h1>Projektet e mia</h1>
+<p class="lead">19 projekte dhe një koleksion ushtrimesh. Zgjidh një demonstrim në shfletues ose hap kodin për udhëzimet e instalimit.</p>
+<section aria-label="Kërkimi dhe filtrat" hidden id="tools">
+<div class="search"><label for="query">Kërko</label><input type="search" id="query" placeholder="Projekt ose teknologji, p.sh. JavaFX">
+<label><input type="checkbox" id="web"> Vetëm në shfletues</label></div>
+<div class="filters">
+<button aria-pressed="true">Të gjitha</button><button>Web</button><button>Java</button><button>Të dhëna</button><button>Dizajn</button><button>Kurs</button>
+<output aria-live="polite"></output></div></section>
+<main>
+<article data-group="Web" id="MjeshtriKS">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>MjeshtriKS</h2><small>React · Express · MySQL · Socket.IO</small>
+<p>Gjej mjeshtër sipas qytetit, krahaso çmimet dhe përgatit një kërkesë për ofertë. Projekt me Eliona Mulajn.</p><details><summary>Si ta provosh</summary><p>Katalogu publik është demonstrim. Rezervimet dhe biseda në kohë reale kërkojnë versionin lokal të plotë.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/MjeshtriKS/">Provoje ↗</a><a href="https://github.com/arjanyy/MjeshtriKS">Kodi ↗</a><a href="https://github.com/arjanyy/MjeshtriKS/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Projekti-09-Arjanit-Gojani">
+<div class="meta"><span>Java</span><span>Në shfletues</span></div>
+<h2>Mbledhjet e fakultetit</h2><small>JavaFX · TCP/TLS · MySQL</small>
+<p>Nga thirrja e mbledhjes te votimi dhe procesverbali. Serveri kontrollon rolet dhe refuzon votat e dyfishta.</p><details><summary>Si ta provosh</summary><p>Provoje vetëm me vota shembull në shfletues. Për disa përdorues njëkohësisht instalo klientin dhe serverin Java.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/Projekti-09-Arjanit-Gojani/">Provoje ↗</a><a href="https://github.com/arjanyy/Projekti-09-Arjanit-Gojani">Kodi ↗</a><a href="https://github.com/arjanyy/Projekti-09-Arjanit-Gojani/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Dizajn" id="TEB-Mobile-UX">
+<div class="meta"><span>Dizajn</span><span>Në shfletues</span></div>
+<h2>TEB Mobile</h2><small>UX/UI · Wireframes · HTML · CSS</small>
+<p>Nga harta e rrugëtimit te një prototip interaktiv për pagesën e furnitorëve.</p><details><summary>Si ta provosh</summary><p>Koncept akademik i pavarur. Faturat janë fiktive. Provo ndryshimin e zgjedhjes para konfirmimit.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/TEB-Mobile-UX/">Provoje ↗</a><a href="https://github.com/arjanyy/TEB-Mobile-UX">Kodi ↗</a><a href="https://github.com/arjanyy/TEB-Mobile-UX/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Projekt-Arjanit-Gojani">
+<div class="meta"><span>Java</span><span>Instalim lokal</span></div>
+<h2>Distributed Task Battle</h2><small>Swing · TCP · RMI · JSON</small>
+<p>Një lojë me sfida me kohë dhe renditje të përbashkët. Projekt me Elionën.</p><details><summary>Si ta provosh</summary><p>Katër procese Java ndajnë koordinimin, detyrat, përgjigjet dhe pikët. Udhëzimet e nisjes janë në 01_SourceCode.</p></details>
+<nav><a href="https://github.com/arjanyy/Projekt-Arjanit-Gojani">Kodi ↗</a><a href="https://github.com/arjanyy/Projekt-Arjanit-Gojani/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Të dhëna" id="Online-Library">
+<div class="meta"><span>Të dhëna</span><span>Instalim lokal</span></div>
+<h2>Online Library</h2><small>SQL · MySQL · XML · JSON · XQuery</small>
+<p>Menaxhimi i librave, anëtarëve, rezervimeve dhe kthimeve me vonesë. Projekt në grup.</p><details><summary>Si ta provosh</summary><p>Provo test.sql në një bazë prove dhe krahaso rezultatet e pyetjeve SQL me shembujt në XML.</p></details>
+<nav><a href="https://github.com/arjanyy/Online-Library">Kodi ↗</a><a href="https://github.com/arjanyy/Online-Library/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="GhostMode-AI">
+<div class="meta"><span>Web</span><span>Instalim lokal</span></div>
+<h2>GhostMode AI</h2><small>Python · FastAPI · Next.js · TypeScript</small>
+<p>Prototip për shqyrtimin e mesazheve dhe lidhjeve të dyshimta me rregulla lokale.</p><details><summary>Si ta provosh</summary><p>Provo API-në me të dhëna fiktive. Integrimi Gemini është fakultativ. Mos dërgo mesazhe ose lidhje private.</p></details>
+<nav><a href="https://github.com/arjanyy/GhostMode-AI">Kodi ↗</a><a href="https://github.com/arjanyy/GhostMode-AI/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="No-Child-Missed">
+<div class="meta"><span>Web</span><span>Instalim lokal</span></div>
+<h2>No Child Missed</h2><small>NestJS · Next.js · TypeScript · REST</small>
+<p>Prototip edukativ për kujtesa, termine dhe komunikim mes prindërve dhe stafit.</p><details><summary>Si ta provosh</summary><p>Përdor vetëm llogaritë dhe të dhënat e sajuara të demonstrimit. Ky prototip punon në kompjuterin lokal.</p></details>
+<nav><a href="https://github.com/arjanyy/No-Child-Missed">Kodi ↗</a><a href="https://github.com/arjanyy/No-Child-Missed/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Arjanit-Gojani-BFS-DFS">
+<div class="meta"><span>Java</span><span>Instalim lokal</span></div>
+<h2>BFS dhe DFS</h2><small>Java · Swing · Grafe · Algoritme</small>
+<p>Krahaso përshkimin në gjerësi dhe në thellësi. Projekt me Eliona Mulajn.</p><details><summary>Si ta provosh</summary><p>Me JDK 17 hap app/BFS_DFS.jar dhe zgjidh kulmet 0 dhe 5. Krahaso rrugët dhe provo edhe kulmin e izoluar 6.</p></details>
+<nav><a href="https://github.com/arjanyy/Arjanit-Gojani-BFS-DFS">Kodi ↗</a><a href="https://github.com/arjanyy/Arjanit-Gojani-BFS-DFS/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="Study-Planner">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Planifikuesi i studimeve</h2><small>React · Vite · localStorage</small>
+<p>Ndërto orarin e semestrit brenda kufirit prej 18 ECTS.</p><details><summary>Si ta provosh</summary><p>Kërko lëndët sipas kodit, zgjidh tri lëndë dhe rifresko faqen për të kontrolluar ruajtjen.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/Study-Planner/">Provoje ↗</a><a href="https://github.com/arjanyy/Study-Planner">Kodi ↗</a><a href="https://github.com/arjanyy/Study-Planner/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="Workshop-Catalog">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Katalogu i punëtorive</h2><small>JavaScript · Fetch · JSON · DOM</small>
+<p>Filtro punëtoritë, krahaso orët me grafik dhe ruaj të preferuarat.</p><details><summary>Si ta provosh</summary><p>Ndrysho renditjen dhe kontrollo si ndryshojnë totalet. Projekti përfshin dhjetë teste me Node.js.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/Workshop-Catalog/">Provoje ↗</a><a href="https://github.com/arjanyy/Workshop-Catalog">Kodi ↗</a><a href="https://github.com/arjanyy/Workshop-Catalog/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="Expense-Manager">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Expense Manager</h2><small>React · JavaScript · Vite</small>
+<p>Kontrollo shpenzimet e dukshme kundrejt buxhetit prej 20 €.</p><details><summary>Si ta provosh</summary><p>Zgjidh Studime për të provuar kufirin dhe Argëtim për listën bosh. Te kursi WWW gjendet edhe detyra fillestare.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/Expense-Manager/">Provoje ↗</a><a href="https://github.com/arjanyy/Expense-Manager">Kodi ↗</a><a href="https://github.com/arjanyy/Expense-Manager/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="JavaVIII-Katalogu-i-Lendeve">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Katalogu i lëndëve</h2><small>JavaScript · JSON · ECTS</small>
+<p>Raport i kredive sipas semestrit dhe statusit të lëndëve.</p><details><summary>Si ta provosh</summary><p>Krahaso semestrat 5 dhe 6. Në fund të faqes shfaqen rezultatet e tetë testeve.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/JavaVIII-Katalogu-i-Lendeve/">Provoje ↗</a><a href="https://github.com/arjanyy/JavaVIII-Katalogu-i-Lendeve">Kodi ↗</a><a href="https://github.com/arjanyy/JavaVIII-Katalogu-i-Lendeve/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Dizajn" id="Digital-Passport">
+<div class="meta"><span>Dizajn</span><span>Në shfletues</span></div>
+<h2>Pasaporta digjitale</h2><small>HTML · CSS · SVG</small>
+<p>Historia e Arta Orbitës, udhërrëfyese e një kampusi imagjinar.</p><details><summary>Si ta provosh</summary><p>Tri faqe të lidhura dhe ilustrim SVG. Projekti fillestar i javës së parë ruhet në koleksionin WWW.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/Digital-Passport/">Provoje ↗</a><a href="https://github.com/arjanyy/Digital-Passport">Kodi ↗</a><a href="https://github.com/arjanyy/Digital-Passport/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Distributed-Chat">
+<div class="meta"><span>Java</span><span>Instalim lokal</span></div>
+<h2>Distributed Chat</h2><small>JavaFX · TCP · Threads</small>
+<p>Bisedë në dhoma me emra unikë dhe mesazhe në kohë reale.</p><details><summary>Si ta provosh</summary><p>Nis serverin në localhost dhe lidh dy klientë. Përdor mesazhe shembull sepse lidhja është pa TLS.</p></details>
+<nav><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Distributed-Chat">Kodi ↗</a><a href="Distributed-Chat.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="AES-Server">
+<div class="meta"><span>Java</span><span>Instalim lokal</span></div>
+<h2>Serveri AES</h2><small>Java · TCP · AES-GCM · Semaphore</small>
+<p>Tre klientë mund të dërgojnë kërkesa paralelisht. Klienti i katërt merr sinjalin BUSY.</p><details><summary>Si ta provosh</summary><p>Demonstrim lokal. Serveri e enkripton tekstin pas marrjes. Përdor vetëm tekst shembull.</p></details>
+<nav><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/AES-Server">Kodi ↗</a><a href="AES-Server.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Steffensen-Method-Java">
+<div class="meta"><span>Java</span><span>Në shfletues</span></div>
+<h2>Metoda Steffensen</h2><small>Java · Analizë numerike</small>
+<p>Përafrimi i rrënjëve të funksioneve me një metodë iterative.</p><details><summary>Si ta provosh</summary><p>Shembull mësimor i rindërtuar. Demonstrimi në shfletues llogarit rrënjën katrore. Kodi Java përmban edhe teste të tjera.</p></details>
+<nav><a class="try" href="/#demo">Provoje ↗</a><a href="https://github.com/arjanyy/Steffensen-Method-Java">Kodi ↗</a><a href="https://github.com/arjanyy/Steffensen-Method-Java/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Java" id="Java-Concurrency-Multithreading">
+<div class="meta"><span>Java</span><span>Instalim lokal</span></div>
+<h2>Java Concurrency</h2><small>Threads · AtomicInteger · Fork/Join</small>
+<p>Krahaso numëruesit paralelë dhe kontrollo sa punëtorë hyjnë njëkohësisht në një seksion kritik.</p><details><summary>Si ta provosh</summary><p>Koleksion ushtrimesh i rindërtuar nga temat e kursit. Nis CounterComparison, SemaphoreDemo dhe ForkJoinSumDemo.</p></details>
+<nav><a href="https://github.com/arjanyy/Java-Concurrency-Multithreading">Kodi ↗</a><a href="https://github.com/arjanyy/Java-Concurrency-Multithreading/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="Discount-Calculator">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Kalkulatori i zbritjeve</h2><small>React · Vite</small>
+<p>Krahaso çmimet për sasi të ndryshme dhe gjej kufirin e zbritjes prej 10%.</p><details><summary>Si ta provosh</summary><p>Zgjidh dy çanta për të parë çmimin të zbresë nga 50 € në 45 €.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/projects/Discount-Calculator/docs/">Provoje ↗</a><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Discount-Calculator">Kodi ↗</a><a href="Discount-Calculator.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Web" id="Workshop-Booking">
+<div class="meta"><span>Web</span><span>Në shfletues</span></div>
+<h2>Punëtori për dy</h2><small>React · Filtrim</small>
+<p>Gjej aktivitete me vende për dy persona dhe shiko sa vende do të mbeteshin.</p><details><summary>Si ta provosh</summary><p>Simulim me të dhëna shembull. Nuk kryen rezervime reale.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/projects/Workshop-Booking/docs/">Provoje ↗</a><a href="https://github.com/arjanyy/arjanyy.github.io/tree/main/projects/Workshop-Booking">Kodi ↗</a><a href="Workshop-Booking.zip">ZIP ↓</a></nav>
+</article>
+<article data-group="Kurs" id="fshmn-programinewww-arjanitgojani">
+<div class="meta"><span>Kurs</span><span>Në shfletues</span></div>
+<h2>Programimi në WWW</h2><small>HTML · CSS · SVG · JavaScript · React</small>
+<p>Nëntë ushtrime dhe materiale kursi, nga Muzeu i sendeve te formularët dhe filtrimi i aktiviteteve.</p><details><summary>Si ta provosh</summary><p>Përfshin variantet fillestare të pasaportës dhe menaxhimit të shpenzimeve. Këto janë pjesë e koleksionit.</p></details>
+<nav><a class="try" href="https://arjanyy.github.io/fshmn-programinewww-arjanitgojani/">Provoje ↗</a><a href="https://github.com/arjanyy/fshmn-programinewww-arjanitgojani">Kodi ↗</a><a href="https://github.com/arjanyy/fshmn-programinewww-arjanitgojani/archive/refs/heads/main.zip">ZIP ↓</a></nav>
+</article></main>
+<p hidden id="empty">Nuk u gjet asnjë projekt. <button id="clear">Hiq filtrat</button></p>
+<footer><a href="/#skills">Aftësitë dhe përvoja ↗</a><a href="https://github.com/arjanyy">GitHub · arjanyy ↗</a></footer>
+<script src="filter.js"></script></body></html>
