@@ -33,3 +33,13 @@ document.querySelector('#clear').onclick = () => {
 }
 update()
 tools.hidden = false
+
+const themeButton = document.getElementById('theme')
+const refreshTheme = () => {themeButton.textContent=document.documentElement.dataset.theme==='light'?'Tema e errët':'Tema e çelët'}
+themeButton.onclick = () => {
+  const next=document.documentElement.dataset.theme==='light'?'dark':'light'
+  document.documentElement.dataset.theme=next
+  try{localStorage.setItem('ag-theme',next)}catch{}
+  refreshTheme()
+}
+refreshTheme()

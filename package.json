@@ -1,0 +1,31 @@
+{
+  "name": "arjanit-gojani-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /src/",
+    "build": "tsc --noEmit && vite build --base=/bundle/ && node --import tsx scripts/render.tsx",
+    "serve": "vite --host 127.0.0.1",
+    "test": "node scripts/check.mjs",
+    "cv": "node scripts/cv.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/mrs-saint-delafield": "^6.0.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

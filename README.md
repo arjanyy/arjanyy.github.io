@@ -1,8 +1,55 @@
-# Arjanit Gojani · Computer Science
+# Arjanit Gojani · Developer portfolio
 
-[Personal portfolio](https://arjanyy.github.io/) · [Interactive project directory](https://arjanyy.github.io/projects/) · [Skills and examples](https://arjanyy.github.io/#skills)
+[Portfolio](https://arjanyy.github.io/) · [Work](https://arjanyy.github.io/#projects) · [CV](https://arjanyy.github.io/CV-Arjanit_Gojani.pdf) · [Katalogu në shqip](https://arjanyy.github.io/projects/)
 
-I study Computer Science at the University of Prishtina. My projects explore networked Java applications, database design, web development and user interfaces. The directory links to standalone repositories, four projects in this repository and one collection of web coursework. Group projects retain their contributors.
+I study Computer Science at the University of Prishtina. My projects range from a Java voting server to a home services platform for Kosovo. I’ve been accepted for an Erasmus+ exchange at HWR Berlin for Summer Semester 2027.
+
+[![Arjanit Gojani’s portfolio](media/share.jpg)](https://arjanyy.github.io/)
+
+## Explore
+
+- Use **Ctrl + K** or **⌘ K** to jump to a project or section. The arrow keys move through results, Enter opens one and Escape closes the dialog.
+- Filter the project gallery by technology or use the search box. Each entry links to its source. The detail view explains team contributions and which features require a local setup.
+- Try the [Steffensen calculator](https://arjanyy.github.io/#demo) with a different number or starting guess.
+- The contact form validates the fields and opens an email draft. The visitor sends the message from their mail app. The site has no form backend.
+- Theme preferences stay in the browser. The layout supports keyboard navigation and reduced motion.
+
+The English gallery lists 21 entries. The [Albanian directory](projects/) groups 19 projects and the WWW course collection. The gallery also features Museum of Objects from that collection and this portfolio. The collection includes early versions of some projects and should not be added to the project count.
+
+## Develop locally
+
+Use Node.js 22.12 or later and npm. The site uses React, TypeScript, Vite, CSS and Lucide. GitHub Pages can serve the checked-in output directly.
+
+```sh
+npm ci
+npm run dev
+```
+
+The editable page is at `http://localhost:5173/src/`. To preview the generated homepage, run the following and open `http://localhost:5173/` after stopping the development server.
+
+```sh
+npm run build
+npm run serve
+```
+
+- Edit project descriptions, tags, credits, links and contact details in [src/data.ts](src/data.ts).
+- [src/Hero.tsx](src/Hero.tsx), [src/Story.tsx](src/Story.tsx), [src/Projects.tsx](src/Projects.tsx) and [src/Contact.tsx](src/Contact.tsx) hold the page sections. [src/App.tsx](src/App.tsx) connects navigation, dialogs and keyboard shortcuts.
+- The template lives in [src/index.html](src/index.html). [scripts/render.tsx](scripts/render.tsx) pre-renders the React page with the compiled CSS. Edit the source and rebuild to update the generated root page and `bundle/`.
+- [media/](media/) contains the supplied portrait, responsive WebP copies, project screenshots, the link preview and icon assets. For the CV, edit [scripts/cv.html](scripts/cv.html) and run `npm run cv` with Chrome installed.
+- [projects/](projects/) retains the Albanian directory, four source projects, ZIP archives and two embedded web demos. Its index is maintained independently so existing links and downloads remain available.
+
+## Check and publish
+
+```sh
+npm run build
+npm test
+```
+
+The tests use Playwright Core with an installed Google Chrome and axe-core. They start a temporary local server and exercise ten viewport sizes, both themes, keyboard controls, search, project details, the calculator, contact validation and the directory. To check the deployed version, run `PORTFOLIO_URL=https://arjanyy.github.io/ npm test`.
+
+Commit the updated source, public assets, root `index.html`, and the complete generated `bundle/` together. Push to `main`. GitHub Pages publishes the branch root. Check the Pages deployment in GitHub Actions and test the public URL after it finishes.
+
+Geist, Instrument Serif and Mrs Saint Delafield are served locally via Fontsource. The signature is a typographic treatment of my name. Technology marks come from Devicon. The remaining icons are from Lucide. See [the license notices](media/licenses/).
 
 ## Skills in practice
 

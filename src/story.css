@@ -1,0 +1,496 @@
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 8vw, 128px);
+  align-items: start;
+}
+.copy {
+  display: grid;
+  gap: 14px;
+  margin: 25px 0 30px;
+  font-size: clamp(1rem, 1.18vw, 1.1rem);
+}
+.education {
+  align-self: center;
+  background: linear-gradient(145deg, var(--wash), transparent 72%), var(--surface);
+  border: 1px solid var(--line);
+  padding: clamp(26px, 3vw, 50px);
+  border-radius: 18px;
+}
+.education h3 {
+  font-size: clamp(1.5rem, 2vw, 1.85rem);
+  margin-bottom: 32px;
+}
+.timeline {
+  display: grid;
+  gap: 34px;
+}
+.timeline > div {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+.timeline > div:not(:last-child)::after {
+  content: '';
+  width: 1px;
+  background: var(--border);
+  position: absolute;
+  top: 54px;
+  bottom: -26px;
+  left: 23px;
+}
+.tile {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  height: 46px;
+  background: var(--wash);
+  color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+.timeline h3,
+.timeline h4 {
+  font-size: clamp(1.25rem, 1.65vw, 1.55rem);
+  margin: 6px 0 9px;
+  letter-spacing: -0.03em;
+}
+.timeline p,
+.awards p {
+  font-size: 0.97rem;
+  line-height: 1.62;
+}
+.timeline .micro,
+.awards .micro {
+  letter-spacing: 0.055em;
+  font-size: 0.73rem;
+}
+.languages {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  font-size: 0.89rem;
+  flex-wrap: wrap;
+}
+.languages svg {
+  margin-right: 8px;
+  color: var(--accent);
+}
+.languages span {
+  color: var(--muted);
+}
+.languages i {
+  width: 1px;
+  height: 16px;
+  background: var(--border);
+  margin: 0 8px;
+}
+.skills-layout,
+.awards {
+  margin-top: 38px;
+}
+.skill-panel {
+  animation: enter 0.35s var(--ease);
+}
+.tech {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 14px;
+  padding: 0;
+  margin: 24px 0;
+}
+.tech li {
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 13px;
+  min-height: 138px;
+  font-size: 0.94rem;
+  font-weight: 510;
+  transition: border-color 0.25s;
+}
+.tech img,
+.tech svg {
+  width: 38px;
+  height: 38px;
+  transition: transform 0.3s var(--ease);
+  color: var(--accent);
+}
+.tech li:hover {
+  border-color: var(--border);
+}
+.tech li:hover :is(img, svg) {
+  transform: translateY(-4px);
+}
+:root:not([data-theme='light']) .mono-icon {
+  filter: brightness(0) invert(1);
+}
+.example,
+.example button {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.example {
+  padding: 16px 22px;
+  background: var(--wash);
+  border-radius: 10px;
+  color: var(--accent);
+}
+.example p {
+  font-size: 0.945rem;
+}
+.example button {
+  margin-left: auto;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+  font-weight: 540;
+}
+.example button:hover {
+  color: var(--ink);
+}
+.awards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.awards article {
+  padding: clamp(20px, 2vw, 30px);
+}
+.awards article:last-child {
+  background: linear-gradient(160deg, var(--wash), transparent), var(--surface);
+}
+.awards svg {
+  color: var(--accent);
+  margin-bottom: 38px;
+}
+.awards h3 {
+  font-size: clamp(1.28rem, 1.55vw, 1.55rem);
+  margin: 9px 0 12px;
+}
+#contact h2 {
+  font-size: clamp(2.6rem, 4.2vw, 4rem);
+  letter-spacing: -0.05em;
+  max-width: 16ch;
+}
+.email,
+.email a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.email {
+  margin-top: 32px;
+  font-size: clamp(0.95rem, 1.35vw, 1.15rem);
+}
+.email a {
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+.email button,
+.email a svg {
+  color: var(--accent);
+}
+.email button svg {
+  width: 17px;
+}
+.copy-note {
+  min-height: 1.7rem;
+  font-size: 0.88rem;
+  color: var(--accent);
+}
+#contact .socials {
+  margin-left: -10px;
+}
+.contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+.contact-form > :nth-child(n + 3) {
+  grid-column: 1/-1;
+}
+.contact-form label,
+.demo-controls label {
+  font-size: 0.925rem;
+  font-weight: 510;
+}
+.contact-form input,
+.contact-form textarea,
+.demo-controls input {
+  display: block;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px 14px;
+}
+.contact-form textarea {
+  min-height: 118px;
+  resize: vertical;
+}
+.contact-form input:user-invalid,
+.contact-form textarea:user-invalid {
+  border-color: #db7676;
+}
+.contact-form button {
+  justify-self: start;
+}
+.contact-form p {
+  font-size: 0.875rem;
+  margin-top: -8px;
+  color: var(--muted);
+}
+.contact-form a {
+  text-decoration: underline;
+  color: var(--accent);
+}
+footer {
+  padding: 44px 0 54px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 34px;
+  justify-content: space-between;
+  align-items: center;
+}
+footer > div,
+footer nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+footer p,
+footer nav {
+  font-size: 0.85rem;
+}
+footer nav {
+  flex-wrap: wrap;
+  max-width: 370px;
+  gap: 10px 18px;
+}
+footer > div:last-child {
+  gap: 9px;
+}
+.top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: var(--layer);
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 16px #0002;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
+  z-index: 4;
+}
+.scrolled .top {
+  opacity: 1;
+  visibility: visible;
+}
+.top:hover {
+  background: var(--surface);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal:not(.visible):not(:focus-within) {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  .reveal {
+    transition:
+      transform 0.6s var(--ease),
+      opacity 0.45s;
+  }
+}
+@media (max-width: 1100px) {
+  .split {
+    gap: 5vw;
+  }
+  .awards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tech {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .top {
+    right: 10px;
+    bottom: 12px;
+  }
+}
+@media (max-width: 880px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 42px;
+  }
+  .split h2 br {
+    display: none;
+  }
+  #contact h2 {
+    max-width: 19ch;
+  }
+  .copy {
+    max-width: 62ch;
+  }
+  .example {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .example p {
+    flex: 1;
+  }
+  .example button {
+    margin: 0 0 0 38px;
+    flex-basis: 100%;
+  }
+  footer {
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  footer nav {
+    order: 3;
+    max-width: none;
+  }
+}
+@media (max-width: 600px) {
+  .awards,
+  .contact-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tech {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .tech li {
+    min-height: 108px;
+    gap: 8px;
+  }
+  .tech img,
+  .tech svg {
+    width: 30px;
+    height: 30px;
+  }
+  .skills-layout,
+  .awards {
+    margin-top: 26px;
+  }
+  .education {
+    padding: 24px 18px;
+  }
+  .timeline > div {
+    gap: 13px;
+  }
+  .timeline .micro {
+    font-size: 0.68rem;
+  }
+  .timeline p,
+  .awards p {
+    font-size: 0.925rem;
+  }
+  .tile {
+    flex-basis: 38px;
+    height: 38px;
+  }
+  .tile svg {
+    width: 20px;
+  }
+  .timeline > div:not(:last-child)::after {
+    left: 19px;
+    top: 46px;
+  }
+  .languages svg {
+    display: none;
+  }
+  .languages {
+    font-size: 0.8rem;
+    gap: 5px;
+  }
+  .languages i {
+    margin: 0 4px;
+  }
+  .example {
+    padding: 17px;
+    gap: 10px;
+  }
+  .example button {
+    margin: 0;
+    flex-basis: auto;
+    flex-shrink: 1;
+  }
+  .example > svg {
+    display: none;
+  }
+  .example p {
+    min-width: 100%;
+  }
+  .awards svg {
+    margin-bottom: 18px;
+  }
+  .email {
+    gap: 3px;
+  }
+  .email a {
+    gap: 8px;
+    font-size: min(0.95rem, 4.1vw);
+  }
+  .email a svg {
+    width: 17px;
+  }
+  footer > div:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  footer {
+    gap: 18px;
+    padding-bottom: 70px;
+  }
+  .top {
+    width: 38px;
+    height: 38px;
+  }
+}
+@media print {
+  .site-header,
+  .hero-foot,
+  .top,
+  .actions,
+  .contact-form,
+  .filters,
+  .more,
+  .icon-btn,
+  footer nav,
+  .switches {
+    display: none;
+  }
+  :root {
+    --bg: white;
+    --ink: #151420;
+    --text: #363342;
+    --accent: #5f388f;
+    --section: 32px;
+    --surface: white;
+    --line: #ccc;
+  }
+  .reveal:not(.visible):not(:focus-within) {
+    opacity: 1;
+    transform: none;
+  }
+  .card,
+  .awards article,
+  .education {
+    break-inside: avoid;
+  }
+  #home {
+    min-height: 0;
+  }
+}
